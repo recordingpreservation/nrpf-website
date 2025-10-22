@@ -58,3 +58,18 @@ from LPs to reel-to-reel tape, and from traditional American folk music to radio
 one-of-a-kind field recordings of American musicians to historical elements of sound recording technologies!
 Learn about more examples of audio heritage preserved
 with support from the National Recording Preservation Foundation at our [NRPF Grants Page]({% link _programs/nrpf-grants.md %}), where you can read about collections we've supported.
+
+# Ways to Give
+
+* Annual giving
+* Gifts/Bequests
+* In-kind services
+* Montly giving: Monthly donors of $50 or more will be recognized as members of the Long Playing Society! 
+
+## Examples/Inspirations
+
+* [transom.org](https://transom.org/about/donate/)
+* [Library of Congress: Ways to Give](https://www.loc.gov/programs/support-the-library-of-congress/ways-to-give/)
+* [Tenement Museum - via GiveLively](https://secure.givelively.org/donate/lower-east-side-tenement-museum)
+* [NFPF Giving Page](https://www.filmpreservation.org/support/making-a-contribution)
+* [Wikimedia Foundation 2022 annual report](https://wikimediafoundation.org/about/annualreport/2022-annual-report/donors/)
