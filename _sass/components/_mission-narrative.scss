@@ -1,0 +1,43 @@
+.mission-narrative {
+  font-family: $font-family-heading;
+  font-size: 21px;
+  line-height: 2;
+
+  p {
+    font-family: $font-family-heading;
+    margin-bottom: 1.5rem;
+    color: #ebebd3;
+  }
+
+  p.lead {
+    font-family: $font-family-base;
+    font-size: 24px;
+    line-height: 1.6;
+    color: #e9f7ff;
+    font-weight: 400;
+
+    @include media-breakpoint-up(md) {
+      font-size: 28px;
+      line-height: 1.7;
+    }
+
+    &:last-of-type {
+      font-weight: 600;
+      margin-bottom: 2rem;
+    }
+  }
+
+  strong {
+    font-weight: 600;
+    color: #ef7a06;
+  }
+
+  .emphasis {
+    color: #ef7a06;
+    font-weight: 600;
+  }
+
+  @include media-breakpoint-up(md) {
+    font-size: 23px;
+  }
+}
