@@ -18,6 +18,9 @@ og_type: article
                 </div>
                 <p>&nbsp;</p>
                 <div class="content">
+                  {%- if page.leader %}
+                  <p class="leader"><strong>{{ page.leader | markdownify | remove: "<p>" | remove: "</p>" | strip }}</strong></p>
+                  {%- endif %}
                   {%- capture dateline -%}{% include press-dateline.html %}{%- endcapture -%}
                   {%- assign dateline = dateline | strip -%}
                   {%- if dateline != "" -%}
