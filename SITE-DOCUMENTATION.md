@@ -118,7 +118,7 @@ description: "Brief summary for SEO and social media sharing"
 
 - `title`: The headline of the press release
 - `date`: Publication date in YYYY-MM-DD format
-- `location`: Dateline location (typically "Washington, D.C.")
+- `location`: Dateline city and AP state abbreviation, e.g. "Ann Arbor, Mich." or "Washington, D.C.". The layout turns it into an AP dateline ("ANN ARBOR, Mich., Dec. 7, 2026 —") at the start of the first paragraph. Don't type a dateline into the body. If you leave it out, the release has no dateline. The body's first paragraph must be the lead paragraph, not a heading or a bold subhead.
 - `author`: Person responsible for the release
 - `categories`: Must include `news` and `press releases`
 - `type`: Must be set to `press release`
