@@ -1,12 +1,12 @@
 ---
 title: "Reviving the Archive: Saving Appalachian Sounds at Appalshop"
 date: 2025-12-10
-author: 
 categories:
   - blog
   - podcast
   - sound files
   - community
+tags:
   - audio preservation
 description: "The Sound Files podcast explores the efforts to preserve, restore, and revive the Appalshop Archive following the devastating 2022 floods in eastern Kentucky."
 image: "/images/podcast/soundfiles-ep06-promo1.png"

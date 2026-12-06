@@ -2,15 +2,13 @@
 title: "Renewing Our Commitment to Sound Preservation"
 date: 2025-12-23
 author: "Jesse A. Johnston"
-categories: 
+categories:
   - blog
   - fundraising
 description: "Help us to amplify our renewal! Consider supporting NRPF in 2025 with a year-end gift."
 donate-button-text: Give Before December 31!
-image: 
 layout: post
 fullWidth: true
-updated: 
 ---
 
 As 2025 draws to a close, I'm thinking about **renewal**. The last two years have seen a renewed presence and vision for the National Recording Preservation Foundation. This has brought many transformations: renewing our board leadership, raising awareness of NRPF and audio preservation work through the [_Sound Files_ podcast]({% link _programs/nrpf-podcast.md %}), a refreshed visual identity and expanded digital presence, and renewed pursuit of our mandate to promote and preserve America's recorded sound history through philanthropy and grants.

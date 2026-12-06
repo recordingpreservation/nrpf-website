@@ -3,11 +3,12 @@ title: "Chris Strachwitz on the Importance of Audio Preservation"
 date: 2013-11-11
 permalink: /video-chris-strachwitz-on-the-importance-of-audio-preservation/
 author: "William Levay"
-categories: 
+categories:
   - news
   - blog
   - video
 fullWidth: false
+description: "Chris Strachwitz, president of Arhoolie Records and the Arhoolie Foundation, speaks about the importance of preserving audio recordings for future generations."
 ---
 
 Chris Strachwitz, president of Arhoolie Records and the Arhoolie Foundation, speaks about the importance of preserving audio recordings for future generations.

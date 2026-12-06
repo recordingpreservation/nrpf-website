@@ -1,13 +1,14 @@
 ---
 title: "Sound Files: Archival Repatriation and Native American Audio Archives"
 date: 2024-09-20
-author: "Jesse Johnston"
-categories: 
+author: "Jesse A. Johnston"
+categories:
   - blog
   - podcast
   - sound files
   - community
-  - native american
+tags:
+  - Native American
   - repatriation
   - audio repatriation
 description: "New episode of the Sound Files podcast features the Federal Cylinder Project and Native American audio archives at the American Folklife Center."

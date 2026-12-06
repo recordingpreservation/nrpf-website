@@ -6,11 +6,12 @@ categories:
   - podcast
   - sound files
   - community
+tags:
   - audio preservation
   - oral history
   - language preservation
-  - indigenous languages
-  - alaska native language
+  - Indigenous languages
+  - Alaska Native languages
 description: "The <em>Sound Files</em> podcast traces the preservation journey of the Cuttlefish Project, a series of oral histories that contain a wealth of cultural knowledge and Alaska Native language."
 image: "/images/podcast/soundfiles-ep07-main-graphic.png"
 episode_number: 7

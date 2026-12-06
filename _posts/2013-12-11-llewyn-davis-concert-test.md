@@ -2,7 +2,7 @@
 title: "Llewyn Davis Concert Will Air on Showtime"
 date: 2013-12-11
 author: "William Levay"
-categories: 
+categories:
   - news
   - blog
 description: "NRPF board member T-Bone Burnett, and Joel and Ethan Coen, donated $15,000 of the proceeds to the Foundation."

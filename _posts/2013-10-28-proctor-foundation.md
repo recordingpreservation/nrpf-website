@@ -3,9 +3,11 @@ title: "Mattina R. Proctor Foundation Awards Grant for Maine Audio Preservation"
 date: 2013-10-28
 permalink: /mattina-r-proctor-foundation-awards-grant-for-maine-audio-preservation/
 author: "William Levay"
-categories: 
+categories:
   - news
+tags:
   - donation
+description: "The Mattina R. Proctor Foundation awards the NRPF a $5,000 grant to preserve culturally significant recordings from Maine."
 ---
 
 The Mattina R. Proctor Foundation has awarded the National Recording Preservation Foundation a $5,000 grant for the preservation of culturally-significant recordings from Maine, with a special emphasis on the mid-coastal region.

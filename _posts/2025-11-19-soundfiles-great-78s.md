@@ -1,12 +1,12 @@
 ---
 title: "The Great 78 Project Battles to Save Historic Sounds"
 date: 2025-11-19
-author: 
 categories:
   - blog
   - podcast
   - sound files
   - community
+tags:
   - audio preservation
 description: "Ready to step back in time? This episode explores The Great 78 Project, an initiative by the Internet Archive and George Blood Audio to preserve old records as digital treasures."
 image: "/images/podcast/soundfiles-ep05-promo1.png"

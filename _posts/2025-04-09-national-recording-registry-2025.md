@@ -1,16 +1,17 @@
 ---
 title: "A Salute to the 2025 Additions to the National Recording Registry"
 date: 2025-04-09
-author: Jesse A. Johnston
-categories: 
+author: "Jesse A. Johnston"
+categories:
   - blog
-  - fundraising
-  - annual reports
+  - community
+tags:
+  - National Recording Registry
+  - Library of Congress
 description: "NRPF celebrates the 2025 additions to the National Recording Registry. The Librarian of Congress, Carla Hayden, announced 25 new additions to the registry, chosen for their signifance to the cultural, historical, or aesthetic importance to the nation’s recorded sound heritage."
 image: "/images/blog/NRR_2025_generic.jpg"
 layout: post
 fullWidth: true
-updated: 
 ---
 
 The National Recording Preservation Foundation congratulates the artists, composers, songwriters, and publishers recognized in the National Recording Registry's Class of 2025. Each year, the Librarian of Congress selects twenty-five sound recordings, chosen from a slate of public nominations, which represent audio treasures worthy of preservation in perpetuity based on their cultural, historical or aesthetic importance to the nation's recorded sound heritage. The [2025 inductees were announced today](https://newsroom.loc.gov/news/national-recording-registry-inducts-sounds-of-elton-john--chicago--broadway-s--hamilton---mary-j.-bl/s/986b2312-27dd-4b66-bd41-3113e0cb2e57)!

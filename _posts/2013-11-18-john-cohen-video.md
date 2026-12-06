@@ -3,11 +3,12 @@ title: "John Cohen on Preserving Recorded Sound Heritage"
 date: 2013-11-18
 permalink: /video-john-cohen-on-preserving-our-recorded-heritage/
 author: "William Levay"
-categories: 
+categories:
   - news
   - blog
   - video
 fullWidth: false
+description: "John Cohen, musicologist, photographer, filmmaker, and founding member of the New Lost City Ramblers, speaks about preserving our recorded heritage."
 ---
 
 John Cohen, musicologist, photographer, filmmaker, and founding member of the New Lost City Ramblers, speaks about the importance of preserving our recorded heritage.

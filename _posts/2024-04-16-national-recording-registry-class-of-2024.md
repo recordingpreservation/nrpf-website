@@ -1,10 +1,13 @@
 ---
 title: "Celebrating the 2024 Class of the National Recording Registry"
 date: 2024-04-16
-author: "Jesse Johnston"
-categories: 
+author: "Jesse A. Johnston"
+categories:
   - blog
   - community
+tags:
+  - National Recording Registry
+  - Library of Congress
 description: "NRPF celebrates 2024 inductees to the National Recording Registry. The Librarian of Congress, Carla Hayden, has announced the selection of 25 additions to the registry, chosen for their signifance to the cultural, historical, or aesthetic importance to the nation's recorded sound heritage."
 image: /images/blog/natrecregistry-2024-graphic.jpg
 layout: post

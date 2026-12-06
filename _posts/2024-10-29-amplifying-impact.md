@@ -1,9 +1,8 @@
 ---
 title: "Amplifying Impact: Growing the NRPF’s Grantmaking Voice"
-teaser: ""
 date: 2024-10-29
 author: "Madison Haack"
-categories: 
+categories:
   - blog
   - grants
   - community
@@ -11,7 +10,6 @@ description: "NRPF's 2024 summer grant and communications intern reflects on wor
 image: "/images/blog/headphones-tapes-blue.png"
 layout: post
 fullWidth: true
-updated: 
 ---
 
 _This is a guest post by [Madison Haack]({% link _team/madison-haack.md %}), 2024 NRPF Grants Management Intern, who worked to research the history and documentation of NRPF grants from 2012 to 2023._

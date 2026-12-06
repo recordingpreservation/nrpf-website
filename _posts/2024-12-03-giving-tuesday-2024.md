@@ -1,15 +1,13 @@
 ---
 title: "Choose NRPF on GivingTuesday 2024"
 date: 2024-12-03
-author:
-categories: 
+categories:
   - blog
   - fundraising
 description: "On GivingTuesday 2024, consider a gift to the National Recording Preservation Foundation!"
 image: "/images/features/Giving Tuesday 2024-givelively.png"
 layout: post
 fullWidth: true
-updated: 
 ---
 
 ![Consider a donation to the National Recording Preservation Foundation on GivingTuesday 2024](/images/features/Giving Tuesday 2024-givelively.png)

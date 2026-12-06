@@ -3,9 +3,11 @@ title: "Chervenak-Nunnallé Foundation Donates $10,000 to NRPF"
 date: 2013-10-29
 permalink: /chervenak-nunnalle-foundation-donates-10000-to-nrpf/
 author: "William Levay"
-categories: 
+categories:
   - news
+tags:
   - donation
+description: "The Chervenak-Nunnallé Foundation donates $10,000 to the National Recording Preservation Foundation."
 ---
 
 We are delighted to announce that the Chervenak-Nunnallé Foundation has donated $10,000 to the National Recording Preservation Foundation.

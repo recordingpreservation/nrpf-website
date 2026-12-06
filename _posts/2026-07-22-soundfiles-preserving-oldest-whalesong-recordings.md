@@ -6,13 +6,14 @@ categories:
   - podcast
   - sound files
   - community
+tags:
   - audio preservation
   - natural history
   - audograph
-  - woods hole oceanographic institution
+  - Woods Hole Oceanographic Institution
   - science
   - whalesong
-  - nrpf grants
+  - NRPF grants
 description: "The <em>Sound Files</em> podcast recounts the rediscovery and preservation of the oldest known audio recordings of whalesongs, dated to 1949 and preserved in the collections of the Woods Hole Oceanographic Institition. The WHOI preserved these historic recordings with the support of an NRPF grant."
 image: "/images/podcast/soundfiles-ep08-main-graphic.png"
 episode_number: 8

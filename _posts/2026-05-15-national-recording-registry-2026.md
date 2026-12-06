@@ -1,17 +1,17 @@
 ---
 title: "Library of Congress Announces 2026 National Recording Registry Inductions"
 date: 2026-05-15
-author: Jesse A. Johnston
-categories: 
+author: "Jesse A. Johnston"
+categories:
   - blog
-  - fundraising
-  - library of congress
-  - national recording registry
+  - community
+tags:
+  - Library of Congress
+  - National Recording Registry
 description: "This week, NRPF salutes 25 new additions to the National Recording Registry. Inductees were chosen for their significance to the cultural, historical, or aesthetic importance to the nation's recorded sound heritage."
 image: "/images/blog/NRR_2026_rect.jpg"
 layout: post
 fullWidth: true
-updated: 
 ---
 
 The National Recording Preservation Foundation congratulates the artists, composers, songwriters, and publishers recognized in the National Recording Registry's Class of 2026. Each year, the Librarian of Congress selects twenty-five sound recordings, chosen from a slate of public nominations, which represent audio treasures worthy of preservation in perpetuity based on their cultural, historical or aesthetic importance to the nation's recorded sound heritage. The [2026 inductees were just announced!](https://newsroom.loc.gov/news/national-recording-registry-inducts-sounds-of-taylor-swift--beyonc---the-go-go-s--vince-gill--weezer/s/bc258688-e655-4ffb-9f91-f32b94956f36)

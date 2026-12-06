@@ -1,8 +1,8 @@
 ---
 title: "Announcing the Sound Files Podcast"
 date: 2024-04-14
-author: "Jesse Johnston"
-categories: 
+author: "Jesse A. Johnston"
+categories:
   - podcast
   - blog
   - events

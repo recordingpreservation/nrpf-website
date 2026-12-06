@@ -1,14 +1,14 @@
 ---
 title: "Citizen DJ Drops a New Spin on History"
 date: 2025-10-22
-author: 
 categories:
   - blog
   - podcast
   - sound files
   - community
+tags:
   - audio preservation
-  - library of congress
+  - Library of Congress
 description: "Explore the amazing world of Citizen DJ, a platform that lets you remix historical sounds in ways you never imagined. Join us, whether you're a history buff or just love fresh music, in this new episode of <em>Sound Files</em>!"
 image: "/images/podcast/soundfiles-ep04-promo-insta3.png"
 episode_number: 4

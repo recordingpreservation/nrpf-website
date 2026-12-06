@@ -1,16 +1,16 @@
 ---
 title: "NRPF Releases 2023-2024 Annual Report"
 date: 2025-03-31
-author: Jesse A. Johnston
-categories: 
+author: "Jesse A. Johnston"
+categories:
   - blog
   - fundraising
+tags:
   - annual reports
 description: "The National Recording Preservation Foundation releases its annual report for 2024."
 image: "/images/blog/loc-facade-west-cropped.png"
 layout: post
 fullWidth: true
-updated: 
 ---
 
 I am pleased to present the Foundation's Annual Report for 2023 and 2024. As those of you who follow NRPF already know, we have gone through a period of transition and renewal over the past few years, and this report discusses some of the Foundation's changes and strategies going forward. I am excited to introduce this and look forward to sharing more news as we continue our mission to promote and preserve unique, at-risk audio collections that are significant to America's history!

@@ -1,14 +1,15 @@
 ---
 title: "Sound Files: Oral Histories and Native Alaskan Languages"
 date: 2024-06-14
-author: "Jesse Johnston"
-categories: 
+author: "Jesse A. Johnston"
+categories:
   - podcast
   - blog
   - community
   - sound files
+tags:
   - oral history
-  - native alaskan
+  - Native Alaskan
 description: "Listen to our interview with Leslie McCartney on the work of preserving oral history and Native Alaskan languages."
 image: "/images/podcast/soundfiles-2024-1000sq.jpg"
 episode_number: 2

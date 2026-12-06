@@ -2,12 +2,13 @@
 title: "Webinar for Grant Seekers: Funding Audio Preservation Projects"
 teaser: "Expert Panel to Share Grant-Writing Tips for Audio Preservation Projects in April 5 Webinar"
 date: 2024-04-05
-author: "Jesse Johnston"
-categories: 
-  - webinar
+author: "Jesse A. Johnston"
+categories:
   - blog
   - events
   - community
+tags:
+  - webinar
 description: "Learn about grant opportunities for audio preservation projects from the Council for Library and Information Resources, Institute of Museum and Library Services, and the National Endowment for the Humanities! A recording is linked in the post."
 image: "/images/blog/NRPF_RPTF_Grants_Webinar_April_2024.png"
 layout: post
