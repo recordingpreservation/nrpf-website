@@ -2,17 +2,17 @@
 title: National Recording Preservation Foundation Gives Grant for Orson Welles Preservation
 date: 2016-04-26
 author: "Gerald Seligman"
+location: "Bloomington, Ind."
 permalink: /national-recording-preservation-foundation-gives-grant-for-orson-welles-preservation/
 categories: 
   - news
   - press releases
 type: press release
 layout: "press-release"
+leader: Rare Orson Welles recordings to be preserved and shared through Indiana University Libraries and the National Recording Preservation Foundation.
 ---
 
-**Rare Orson Welles recordings to be preserved and shared through Indiana University Libraries and the National Recording Preservation Foundation.**
-
-BLOOMINGTON, Ind. – With the assistance of a $25,000 grant from the National Recording Preservation Foundation to Indiana University Libraries, the university will preserve rare, original recordings of “The Orson Welles Show.” The live radio series produced by its iconic host and namesake debuted Sept. 15, 1941.
+With the assistance of a $25,000 grant from the National Recording Preservation Foundation to Indiana University Libraries, the university will preserve rare, original recordings of “The Orson Welles Show.” The live radio series produced by its iconic host and namesake debuted Sept. 15, 1941.
 
 Previously, internet sites and books have stated that only eight of the 19 “Orson Welles Show” broadcasts have survived.
 
