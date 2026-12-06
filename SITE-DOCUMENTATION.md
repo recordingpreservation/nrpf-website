@@ -55,13 +55,26 @@ layout: post
 **Optional Front Matter Fields:**
 
 ```yaml
+tags:                        # Free-form keywords (people, places, subjects)
+  - National Recording Registry
+  - Library of Congress
 image: "/images/blog/featured-image.jpg"
+image_alt: "Short description of the image"
+updated: 2024-06-03          # Date of a substantive revision
 fullWidth: true              # Use full-width layout
-categories:
-  - podcast                  # Additional categories
-  - events
-  - community
+twitter_card: summary        # Override the default large-image card
 ```
+
+**Categories vs. tags.** `categories` is a short, controlled list for sorting features. Use only these: `blog`, `news`, `podcast`, `sound files`, `community`, `events`, `fundraising`, `grants`, `video`. Podcast episodes must include `sound files`, which the "latest episode" display depends on. Put everything else (subjects, institutions, people, formats) in `tags`. Capitalize proper nouns there.
+
+**Metadata and social sharing.** The `post` layout builds the page metadata from front matter. Nothing has to be added by hand:
+
+- `description` is used for search results and share previews. Any HTML in it is stripped, but keep it to plain text where you can.
+- `image` is the share image. Without one, the default social image is used. Wide images (about 1200×630 or larger) give the best large-image cards. `image_alt` describes the image for screen readers and social platforms. It defaults to the title.
+- `author` should match a person's `title` in `_team/` exactly (e.g. "Jesse A. Johnston"). The metadata then links to their profile. If you leave `author` out, NRPF is credited as the author.
+- `tags` become search keywords. The first category after `blog` becomes the article section.
+- `updated` sets the "modified" date.
+- Podcast posts (`podcast_episode: true`) also describe the episode in their metadata, using `episode_number`, `episode_title` and the episode link in `podcast-soundfiles.json`.
 
 **Example:**
 
@@ -73,6 +86,8 @@ author: "Jesse Johnston"
 categories:
   - blog
   - grants
+tags:
+  - NRPF grants
 description: "NRPF awards $150,000 in preservation grants"
 image: "/images/blog/grants-2024.jpg"
 layout: post
