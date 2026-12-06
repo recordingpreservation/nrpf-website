@@ -1,6 +1,7 @@
 ---
 title: "National Recording Preservation Foundation Awards $28,350 for Audio Preservation"
 date: 2023-11-01
+location: "Washington, D.C."
 author: "Jesse Johnston"
 categories: 
   - news
@@ -19,7 +20,7 @@ image: images/illustrations/gramophone-left-detail-12040507v.jpg
 description: "New grants totaling $28,350 awarded by the National Recording Preservation Foundation (NRPF) to support vital audio preservation projects in 2023."
 ---
 
-Washington, D.C. — The National Recording Preservation Foundation (NRPF) is proud to announce the distribution of awards totaling $28,350 to support vital audio preservation projects. These grants further NRPF's ongoing commitment to safeguard and preserve the vibrant history of recorded sound. The 2023 grants have been awarded to three notable projects: the HBCU Radio Preservation Project; the University of California, Santa Barbara; and Appalshop. Each will undertake essential work dedicated to preserving audio treasures of high cultural and historical significance for future generations.
+The National Recording Preservation Foundation (NRPF) is proud to announce the distribution of awards totaling $28,350 to support vital audio preservation projects. These grants further NRPF's ongoing commitment to safeguard and preserve the vibrant history of recorded sound. The 2023 grants have been awarded to three notable projects: the HBCU Radio Preservation Project; the University of California, Santa Barbara; and Appalshop. Each will undertake essential work dedicated to preserving audio treasures of high cultural and historical significance for future generations.
 
 ## HBCU Radio Preservation Project
 
