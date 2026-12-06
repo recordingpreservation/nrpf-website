@@ -1,6 +1,7 @@
 ---
 layout: default
 bodyClass: "page-press-release"
+og_type: article
 ---
 
 <div class="container pb-6 pt-6 pt-md-10 pb-md-10">
@@ -17,7 +18,14 @@ bodyClass: "page-press-release"
                 </div>
                 <p>&nbsp;</p>
                 <div class="content">
-                  {{content}}
+                  {%- capture dateline -%}{% include press-dateline.html %}{%- endcapture -%}
+                  {%- assign dateline = dateline | strip -%}
+                  {%- if dateline != "" -%}
+                    {%- capture dateline_open -%}<p><span class="dateline">{{ dateline }}</span> &mdash; {% endcapture -%}
+                    {{ content | replace_first: "<p>", dateline_open }}
+                  {%- else -%}
+                    {{ content }}
+                  {%- endif %}
                   <p>###</p>
                   <h2>About the NRPF</h2>
                   {% include nrpf_press_boilerplate.html %}
