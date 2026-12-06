@@ -1,0 +1,23 @@
+{%- comment -%}
+  AP-style dateline for press releases, e.g. "ANN ARBOR, Mich., Dec. 7, 2026".
+  City is upcased; state/region keeps its AP abbreviation as written in page.location.
+  Months follow AP style: March–July spelled out, others abbreviated.
+  Outputs plain text (no HTML); empty if page.location is not set.
+{%- endcomment -%}
+{%- if page.location -%}
+{%- assign loc_parts = page.location | split: ", " -%}
+{%- assign loc_city = loc_parts | first -%}
+{%- assign loc_region = page.location | remove_first: loc_city | remove_first: ", " -%}
+{%- assign month_num = page.date | date: "%-m" | plus: 0 -%}
+{%- case month_num -%}
+{%- when 1 -%}{%- assign ap_month = "Jan." -%}
+{%- when 2 -%}{%- assign ap_month = "Feb." -%}
+{%- when 8 -%}{%- assign ap_month = "Aug." -%}
+{%- when 9 -%}{%- assign ap_month = "Sept." -%}
+{%- when 10 -%}{%- assign ap_month = "Oct." -%}
+{%- when 11 -%}{%- assign ap_month = "Nov." -%}
+{%- when 12 -%}{%- assign ap_month = "Dec." -%}
+{%- else -%}{%- assign ap_month = page.date | date: "%B" -%}
+{%- endcase -%}
+{{ loc_city | upcase }}{% if loc_region != "" %}, {{ loc_region }}{% endif %}, {{ ap_month }} {{ page.date | date: "%-d, %Y" }}
+{%- endif -%}
