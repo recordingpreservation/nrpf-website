@@ -10,6 +10,19 @@ type: press release
 layout: "press-release"
 tags:
   - grants
+  - NRPF grants
+  - audio preservation
+  - University of Pittsburgh
+  - Ahmad Jamal
+  - Sam Rivers
+  - jazz
+  - American Song Archives
+  - Phil Ochs
+  - folk music
+  - Hartwick College
+  - Henry S. F. Cooper Jr.
+  - planetary science
+image: images/social/NRPF-mandala-title-white-blue.png
 description: "The National Recording Preservation Foundation is awarding $20,499 in three grants, which will support audio preservation projects at the University of Pittsburgh, Hartwick College, and the American Song Archives."
 ---
 

@@ -54,17 +54,11 @@
   <meta name="twitter:card" content="{% if page.twitter_card %}{{ page.twitter_card }}{% elsif layout.og_type == "article" and page.image %}summary_large_image{% else %}summary{% endif %}"/>
   {% if site.data.seo.meta_twitter_site %}<meta name="twitter:site" content="{{ site.data.seo.meta_twitter_site }}"/>{% endif %}
   {% if page.meta_twitter_creator %}<meta name="twitter:creator" content="{{ page.meta_twitter_creator }}"/>{% elsif site.data.seo.meta_twitter_creator %}<meta name="twitter:creator" content="{{ site.data.seo.meta_twitter_creator }}"/>{% endif %}
-<<<<<<< HEAD
   <meta name="twitter:title" content="{{ meta_title }}" />
   {% if page.description %}<meta name="twitter:description" content="{{ meta_description }}" />{% endif %}
   {% if page.image %}<meta name="twitter:image" content="{{ page.image | absolute_url }}" />
   <meta name="twitter:image:alt" content="{{ meta_image_alt }}" />{% endif %}
   {% if layout.og_type == "article" %}{% include article-meta.html %}{% endif %}
-=======
-  <meta name="twitter:title" content="{% if page.meta_title %}{{ page.meta_title }}{% else %}{{ page.title }}"{% endif %} />
-  {% if page.image %}<meta name="twitter:image" content="{{ page.image | absolute_url }}" />{% endif %}
-  {% if layout.og_type == "article" %}{% include news-article-meta.html %}{% endif %}
->>>>>>> press-releases
   {% if page.soundfiles_metadata %}{% include soundfiles-metadata-jsonld %}{% endif %}
 
 </head>
