@@ -1,5 +1,5 @@
 ---
-title: "National Recording Preservation Foundation Grants $20,499 to Preserve At-Risk Audio Recordings across the United States"
+title: "National Recording Preservation Foundation Grants $20,499 to Preserve At-Risk Audio Recordings"
 date: 2026-12-07
 author: "Jesse Johnston"
 location: "Washington, D.C."
