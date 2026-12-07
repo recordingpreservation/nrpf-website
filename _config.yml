@@ -106,6 +106,8 @@ exclude:
   - LICENSE
   - README.md
   - AGENTS.md
+  - SITE-DOCUMENTATION.md
+  - PLAN_*.md
 
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"

@@ -9,5 +9,3 @@ vendor/bundle
 # additional for Mac and NRPF site
 *.DS_Store
 images/team/original/
-Gemfile
-Gemfile.lock
