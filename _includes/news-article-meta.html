@@ -1,0 +1,50 @@
+{%- comment -%}
+  Article meta tags + schema.org NewsArticle JSON-LD for press releases.
+  Included from the <head> of default.html when the layout sets og_type: article.
+{%- endcomment -%}
+{%- capture dateline -%}{% include press-dateline.html %}{%- endcapture -%}
+{%- assign dateline = dateline | strip -%}
+{%- assign share_image = page.image | default: "images/social/NRPF-mandala-title-white-blue.png" -%}
+{%- assign modified = page.last_modified_at | default: page.date -%}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}"/>
+  <meta property="article:modified_time" content="{{ modified | date_to_xmlschema }}"/>
+  <meta property="article:section" content="Press Releases"/>
+  {% if page.author %}<meta property="article:author" content="{{ page.author | escape }}"/>
+  <meta name="author" content="{{ page.author | escape }}"/>{% endif %}
+  {% for tag in page.tags %}<meta property="article:tag" content="{{ tag | escape }}"/>
+  {% endfor %}<link rel="canonical" href="{{ page.url | absolute_url }}"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": {{ page.title | strip_html | jsonify }},
+    {% if page.leader %}"alternativeHeadline": {{ page.leader | strip_html | jsonify }},
+    {% endif %}{% if page.description %}"description": {{ page.description | strip_html | jsonify }},
+    {% endif %}"url": {{ page.url | absolute_url | jsonify }},
+    "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
+    "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ modified | date_to_xmlschema | jsonify }},
+    {% if dateline != "" %}"dateline": {{ dateline | jsonify }},
+    "locationCreated": { "@type": "Place", "name": {{ page.location | jsonify }} },
+    {% endif %}"articleSection": "Press Releases",
+    "genre": "press release",
+    {% if page.tags.size > 0 %}"keywords": {{ page.tags | join: ", " | jsonify }},
+    {% endif %}"inLanguage": "en-US",
+    "isAccessibleForFree": true,
+    "image": [ {{ share_image | absolute_url | jsonify }} ],
+    {% if page.author %}"author": {
+      "@type": "Person",
+      "name": {{ page.author | jsonify }}{% if page.author == site.data.contact.press_contact %},
+      "jobTitle": {{ site.data.contact.press_contact_title | jsonify }}{% endif %},
+      "affiliation": { "@type": "Organization", "name": {{ site.data.contact.org | jsonify }} }
+    },
+    {% else %}"author": { "@type": "Organization", "name": {{ site.data.contact.org | jsonify }}, "url": {{ site.url | jsonify }} },
+    {% endif %}"publisher": {
+      "@type": "Organization",
+      "name": {{ site.data.contact.org | jsonify }},
+      "url": {{ site.url | jsonify }},
+      "email": {{ site.data.contact.email | jsonify }},
+      "logo": { "@type": "ImageObject", "url": {{ "images/logo/nrpf-monogram-logo.png" | absolute_url | jsonify }} }
+    }
+  }
+  </script>
