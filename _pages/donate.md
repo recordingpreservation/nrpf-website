@@ -13,7 +13,7 @@ Support at any level allows us to increase our work to preserve at-risk audio co
 
 You can give directly today using the donation form below. Note that the form may require you to complete a captcha. The form and payment processing are powered by our non-profit partner, GiveLively:
 
-{% include give-lively-widget %}
+{% include give-lively-widget-2026 %}
 
 ## Note about payment processing
 
