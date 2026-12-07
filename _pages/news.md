@@ -1,5 +1,5 @@
 ---
-title: News from the NRPF
+title: NRPF News
 layout: news
 permalink: "/news/"
 description: News and Press Releases
